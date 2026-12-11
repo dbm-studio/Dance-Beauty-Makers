@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dance Beauty Makers — Ballroom Dance Image Studio | Berlin</title>
+  <meta
+    name="description"
+    content="Dance Beauty Makers is a Berlin-based ballroom dance image studio specializing in competition hairstyling and makeup across Europe and the UK."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Dance Beauty Makers Home">
+        <span class="brand-dbm" aria-hidden="true">DBM</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-stack">
+          <span>Dance</span>
+          <span>Beauty</span>
+          <span>Makers</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#tournaments">Tournaments</a>
+        <a href="#services">Services</a>
+        <a href="#rules">Studio Rules</a>
+        <a href="#contacts">Contacts</a>
+        <a href="#booking" class="nav-cta">Book now</a>
+      </nav>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#tournaments">Tournaments</a>
+        <a href="#services">Services</a>
+        <a href="#rules">Studio Rules</a>
+        <a href="#booking">Book now</a>
+        <a href="#contacts">Contacts</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <p class="eyebrow">Berlin &middot; Europe &amp; UK</p>
+          <h1 class="hero-title">
+            Dance<br />
+            <em>Beauty</em><br />
+            Makers
+          </h1>
+          <p class="hero-tagline">Your look for the dance floor</p>
+          <p class="hero-description">
+            Professional ballroom hairstyle &amp; makeup — competition styling crafted for dancers at tournaments across Europe and the United Kingdom.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">Book now</a>
+            <a href="#tournaments" class="btn btn-ghost">Upcoming schedule</a>
+          </div>
+        </div>
+
+        <div class="hero-media" data-reveal data-reveal-delay="1">
+          <figure class="hero-team-figure">
+            <img
+              src="banner-team.png"
+              alt="Dance Beauty Makers — Ballroom hairstyling and makeup team"
+              width="999"
+              height="1645"
+            />
+          </figure>
+        </div>
+      </div>
+
+      <div class="hero-strip" aria-hidden="true">
+        <div class="hero-strip-track">
+          <span>Hairstyling</span>
+          <span>&bull;</span>
+          <span>Ballroom &amp; Latin</span>
+          <span>&bull;</span>
+          <span>Competition Tan</span>
+          <span>&bull;</span>
+          <span>Makeup</span>
+          <span>&bull;</span>
+          <span>Berlin Studio</span>
+          <span>&bull;</span>
+          <span>Europe &amp; UK Tours</span>
+          <span>&bull;</span>
+          <span>Hairstyling</span>
+          <span>&bull;</span>
+          <span>Ballroom &amp; Latin</span>
+          <span>&bull;</span>
+          <span>Competition Tan</span>
+          <span>&bull;</span>
+          <span>Makeup</span>
+          <span>&bull;</span>
+          <span>Berlin Studio</span>
+          <span>&bull;</span>
+          <span>Europe &amp; UK Tours</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Upcoming Tournaments -->
+    <section class="section section-dark" id="tournaments">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">Next 6 Months</p>
+            <h2 class="section-title">Upcoming Tournaments</h2>
+          </div>
+          <p class="section-intro">
+            Our team travels directly to major championships. Reserve your appointment months in advance to secure your floor-ready slot.
+          </p>
+        </div>
+
+        <div class="tournaments-grid">
+          <!-- Card 1: Cologne -->
+          <article class="tournament-card" data-reveal>
+            <div class="tournament-media">
+              <div class="poster-frame">
+                <img
+                  src="IMG_0682.jpg"
+                  alt="CDC goes Xmas — Cologne Dance Championships, 19 December 2026"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="tournament-body">
+              <p class="tournament-meta">
+                <span class="tournament-city">Cologne</span>
+                <span class="meta-divider">/</span>
+                <time datetime="2026-12-19">19 December 2026</time>
+              </p>
+              <h3 class="tournament-title">Cologne Dance Championships</h3>
+              <p class="tournament-categories">Solo &middot; Couple &middot; ProAm &middot; TeacherStudent</p>
+              <div class="tournament-footer">
+                <span class="status-pill">Pre-booking open</span>
+                <a
+                  href="#booking"
+                  class="btn btn-light-outline js-book-tournament"
+                  data-tournament="Cologne Dance Championships, Cologne — 19 December 2026"
+                  data-date="2026-12-19"
+                >
+                  Book
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: UK Open -->
+          <article class="tournament-card" data-reveal data-reveal-delay="1">
+            <div class="tournament-media">
+              <div class="poster-frame">
+                <img
+                  src="IMG_8434.jpg"
+                  alt="The United Kingdom Dance Festival — 19th to 24th January 2027, Bournemouth, UK"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="tournament-body">
+              <p class="tournament-meta">
+                <span class="tournament-city">Bournemouth, UK</span>
+                <span class="meta-divider">/</span>
+                <span>19&ndash;24 January 2027</span>
+              </p>
+              <h3 class="tournament-title">UK Open &mdash; The United Kingdom Dance Festival</h3>
+              <p class="tournament-categories">International Ballroom &amp; Latin Championship</p>
+              <div class="tournament-footer">
+                <span class="status-pill">Pre-booking open</span>
+                <a
+                  href="#booking"
+                  class="btn btn-light-outline js-book-tournament"
+                  data-tournament="UK Open, Bournemouth — 19-24 January 2027"
+                  data-date="2027-01-19"
+                >
+                  Book
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: The Lion Munich -->
+          <article class="tournament-card" data-reveal>
+            <div class="tournament-media">
+              <div class="poster-frame">
+                <img
+                  src="IMG_0683.jpg"
+                  alt="The Lion Dance Championships &amp; Gala Ball, Munich — 6 &amp; 7 February 2027"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="tournament-body">
+              <p class="tournament-meta">
+                <span class="tournament-city">Munich</span>
+                <span class="meta-divider">/</span>
+                <span>6 &amp; 7 February 2027</span>
+              </p>
+              <h3 class="tournament-title">The Lion Dance Championships &amp; Gala Ball</h3>
+              <p class="tournament-categories">Solo &middot; ProAm &middot; Couple &middot; TeacherStudent &middot; Show</p>
+              <div class="tournament-footer">
+                <span class="status-pill">Pre-booking open</span>
+                <a
+                  href="#booking"
+                  class="btn btn-light-outline js-book-tournament"
+                  data-tournament="The Lion, Munich — 6 &amp; 7 February 2027"
+                  data-date="2027-02-06"
+                >
+                  Book
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: German Masters Wiesbaden -->
+          <article class="tournament-card" data-reveal data-reveal-delay="1">
+            <div class="tournament-media">
+              <div class="poster-frame">
+                <img
+                  src="IMG_0684.jpg"
+                  alt="German Masters, Kurhaus Wiesbaden — 1 &amp; 2 May 2027"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="tournament-body">
+              <p class="tournament-meta">
+                <span class="tournament-city">Wiesbaden</span>
+                <span class="meta-divider">/</span>
+                <span>1 &amp; 2 May 2027</span>
+              </p>
+              <h3 class="tournament-title">German Masters</h3>
+              <p class="tournament-categories">Kurhaus Wiesbaden &middot; ProAm &middot; Solo &middot; Couples &middot; Gala</p>
+              <div class="tournament-footer">
+                <span class="status-pill">Pre-booking open</span>
+                <a
+                  href="#booking"
+                  class="btn btn-light-outline js-book-tournament"
+                  data-tournament="German Masters, Wiesbaden — 1 &amp; 2 May 2027"
+                  data-date="2027-05-01"
+                >
+                  Book
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Blackpool Dance Festival -->
+          <article class="tournament-card" data-reveal>
+            <div class="tournament-media">
+              <div class="poster-frame">
+                <img
+                  src="IMG_0687.JPG"
+                  alt="101st Annual Blackpool Dance Festival — End of May 2027"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="tournament-body">
+              <p class="tournament-meta">
+                <span class="tournament-city">Blackpool, UK</span>
+                <span class="meta-divider">/</span>
+                <span>End of May 2027</span>
+              </p>
+              <h3 class="tournament-title">101st Blackpool Dance Festival</h3>
+              <p class="tournament-categories">Annual Ballroom &amp; Latin Dance Festival</p>
+              <div class="tournament-footer">
+                <span class="status-pill">Pre-booking open</span>
+                <a
+                  href="#booking"
+                  class="btn btn-light-outline js-book-tournament"
+                  data-tournament="Blackpool Dance Festival, Blackpool — end of May 2027"
+                  data-date=""
+                >
+                  Book
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services with Prices -->
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div>
+            <p class="eyebrow">Atelier Menu</p>
+            <h2 class="section-title">Services</h2>
+          </div>
+          <p class="section-intro">
+            Bespoke competition hairstyling, tanning, and makeup engineered to stay immaculate from the first qualifying round through the final. Individual rates are confirmed upon booking.
+          </p>
+        </div>
+
+        <div class="services-layout">
+          <div class="services-columns">
+            <!-- 01. Women's Hairstyle -->
+            <div class="service-group" data-reveal>
+              <div class="service-group-header">
+                <span class="group-num">01</span>
+                <h3>Women&rsquo;s Hairstyle</h3>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="service-name">Complicated</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Women's Hairstyle — Complicated">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">Easy</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Women's Hairstyle — Easy">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">ProAm</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Women's Hairstyle — ProAm">Select &rarr;</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 02. Makeup -->
+            <div class="service-group" data-reveal data-reveal-delay="1">
+              <div class="service-group-header">
+                <span class="group-num">02</span>
+                <h3>Makeup</h3>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="service-name">Men&rsquo;s Makeup</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Makeup — Men's Makeup">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">Men&rsquo;s Makeup with the Chest</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Makeup — Men's Makeup with the Chest">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">Makeup</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Makeup — Makeup">Select &rarr;</a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- 03. Men's Hairstyling -->
+            <div class="service-group" data-reveal>
+              <div class="service-group-header">
+                <span class="group-num">03</span>
+                <h3>Men&rsquo;s Hairstyling</h3>
+              </div>
+              <ul class="price-list">
+                <li class="price-item">
+                  <span class="service-name">Classic</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Men's Hairstyling — Classic">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">Latin</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Men's Hairstyling — Latin">Select &rarr;</a>
+                </li>
+                <li class="price-item">
+                  <span class="service-name">Slick</span>
+                  <span class="price-dots" aria-hidden="true"></span>
+                  <a href="#booking" class="service-action js-book-service" data-service="Men's Hairstyling — Slick">Select &rarr;</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="services-aside" data-reveal data-reveal-delay="1">
+            <figure class="image-placeholder image-placeholder--tall" role="img" aria-label="Editorial studio hairstyling and makeup placeholder">
+              <div class="placeholder-frame">
+                <span class="corner corner-tl" aria-hidden="true"></span>
+                <span class="corner corner-tr" aria-hidden="true"></span>
+                <span class="corner corner-bl" aria-hidden="true"></span>
+                <span class="corner corner-br" aria-hidden="true"></span>
+                <svg class="placeholder-art" viewBox="0 0 280 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect x="48" y="54" width="184" height="272" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.3" />
+                  <ellipse cx="140" cy="190" rx="64" ry="96" stroke="currentColor" stroke-width="0.75" stroke-opacity="0.35" />
+                  <line x1="24" y1="190" x2="256" y2="190" stroke="currentColor" stroke-width="0.5" stroke-dasharray="3 5" stroke-opacity="0.22" />
+                </svg>
+                <div class="placeholder-caption">
+                  <span class="placeholder-index">02 / BACKSTAGE DETAIL</span>
+                  <span class="placeholder-label">Hair &amp; Makeup Showcase (3:4)</span>
+                </div>
+              </div>
+            </figure>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Studio Rules -->
+    <section class="section section-dark" id="rules">
+      <div class="container rules-grid">
+        <div class="rules-media" data-reveal>
+          <aside class="etiquette-card" aria-label="Dance Beauty Makers Terms and Studio Etiquette">
+            <div class="etiquette-crest">
+              <span class="brand-dbm">DBM</span>
+              <span class="brand-divider" aria-hidden="true"></span>
+              <span class="brand-stack">
+                <span>Dance</span>
+                <span>Beauty</span>
+                <span>Makers</span>
+              </span>
+            </div>
+            <p class="etiquette-badge">Terms &amp; Etiquette</p>
+            <p class="etiquette-quote">
+              &ldquo;Competition styling runs on precision. Every appointment is dedicated exclusively to preparing you for the spotlight.&rdquo;
+            </p>
+            <dl class="etiquette-metrics">
+              <div>
+                <dt>Arrival Window</dt>
+                <dd>10 min prior</dd>
+              </div>
+              <div>
+                <dt>Payment</dt>
+                <dd>Upon confirmation</dd>
+              </div>
+              <div>
+                <dt>Preparation</dt>
+                <dd>Clean &amp; dry</dd>
+              </div>
+            </dl>
+            <div class="etiquette-footer">
+              <span>@dance_beauty_makers_</span>
+              <span>+380 99 077 62 07</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="rules-content" data-reveal data-reveal-delay="1">
+          <p class="eyebrow">Atelier Standards</p>
+          <h2 class="section-title">Studio Rules &amp; Terms</h2>
+          <ol class="rules-list">
+            <li>
+              <span class="rule-num">01</span>
+              <div>
+                <h3>Advance Reservations &amp; Floor Time</h3>
+                <p>Pre-booking opens months ahead of each tournament via Instagram DM or WhatsApp. Please include your full name and requested services when inquiring. Once the official competition schedule is published, send us your floor time so we can confirm your exact appointment hour.</p>
+              </div>
+            </li>
+            <li>
+              <span class="rule-num">02</span>
+              <div>
+                <h3>Punctuality &amp; Arrival Time</h3>
+                <p>Please arrive <strong>10 minutes prior</strong> to your scheduled appointment. In the event of a delay of up to 15 minutes, the lead stylist reserves the right to adapt the styling concept to ensure you take the floor without rushing.</p>
+              </div>
+            </li>
+            <li>
+              <span class="rule-num">03</span>
+              <div>
+                <h3>Payment Upon Confirmation</h3>
+                <p>Once your tournament slot is confirmed by our team, <strong>full payment is due immediately upon confirmation</strong> to lock in your appointment. Unconfirmed or unpaid slots cannot be held during championship weeks.</p>
+              </div>
+            </li>
+            <li>
+              <span class="rule-num">04</span>
+              <div>
+                <h3>Hair &amp; Skin Preparation</h3>
+                <p>Please arrive with <strong>clean, completely dry hair</strong> and a <strong>clean, bare face</strong> free of any styling wax, oils, gels, creams, or makeup. Proper preparation ensures flawless hold and stage-ready longevity.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Booking Form -->
+    <section class="section section-tinted" id="booking">
+      <div class="container booking-container">
+        <div class="booking-intro" data-reveal>
+          <p class="eyebrow">Reservations</p>
+          <h2 class="section-title">Book Your Look</h2>
+          <p class="section-intro">
+            Submit your request below with your tournament, preferred date, and one or more services. We will review your details and reply to you directly in Instagram DM.
+          </p>
+          <div class="booking-note">
+            <span class="note-label">Instagram DM &amp; WhatsApp</span>
+            <p>
+              Need to update your floor time later? Message
+              <a href="https://instagram.com/dance_beauty_makers_" target="_blank" rel="noopener noreferrer">@dance_beauty_makers_</a>
+              or WhatsApp
+              <a href="https://wa.me/380990776207" target="_blank" rel="noopener noreferrer">+380 99 077 62 07</a>.
+            </p>
+          </div>
+        </div>
+
+        <div class="booking-panel" data-reveal data-reveal-delay="1">
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="form-field">
+              <label for="booking-name">Name <span aria-hidden="true">*</span></label>
+              <input
+                id="booking-name"
+                name="name"
+                type="text"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-instagram">Instagram <span aria-hidden="true">*</span></label>
+                <input
+                  id="booking-instagram"
+                  name="instagram"
+                  type="text"
+                  placeholder="@yourhandle"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label for="booking-whatsapp">Phone Number (WhatsApp) <span aria-hidden="true">*</span></label>
+                <input
+                  id="booking-whatsapp"
+                  name="whatsapp"
+                  type="tel"
+                  placeholder="+49 170 000 00 00"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="booking-tournament">Tournament <span aria-hidden="true">*</span></label>
+                <select id="booking-tournament" name="tournament" required>
+                  <option value="" disabled selected>Select a tournament</option>
+                  <option value="Cologne Dance Championships, Cologne — 19 December 2026">
+                    Cologne Dance Championships, Cologne — 19 December 2026
+                  </option>
+                  <option value="UK Open, Bournemouth — 19-24 January 2027">
+                    UK Open, Bournemouth — 19–24 January 2027
+                  </option>
+                  <option value="The Lion, Munich — 6 &amp; 7 February 2027">
+                    The Lion, Munich — 6 &amp; 7 February 2027
+                  </option>
+                  <option value="German Masters, Wiesbaden — 1 &amp; 2 May 2027">
+                    German Masters, Wiesbaden — 1 &amp; 2 May 2027
+                  </option>
+                  <option value="Blackpool Dance Festival, Blackpool — end of May 2027">
+                    Blackpool Dance Festival, Blackpool — end of May 2027
+                  </option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="booking-date">Date <span aria-hidden="true">*</span></label>
+                <input id="booking-date" name="date" type="date" required />
+              </div>
+            </div>
+
+            <fieldset class="services-fieldset">
+              <legend>Services <span class="legend-hint">(Select one or more)</span> <span aria-hidden="true">*</span></legend>
+
+              <div class="service-picker-groups">
+                <div class="service-picker-group">
+                  <span class="picker-group-label">Women&rsquo;s Hairstyle</span>
+                  <div class="service-chips">
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Women's Hairstyle — Complicated" />
+                      <span>Complicated</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Women's Hairstyle — Easy" />
+                      <span>Easy</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Women's Hairstyle — ProAm" />
+                      <span>ProAm</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="service-picker-group">
+                  <span class="picker-group-label">Makeup</span>
+                  <div class="service-chips">
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Makeup — Men's Makeup" />
+                      <span>Men&rsquo;s Makeup</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Makeup — Men's Makeup with the Chest" />
+                      <span>Men&rsquo;s Makeup with the Chest</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Makeup — Makeup" />
+                      <span>Makeup</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="service-picker-group">
+                  <span class="picker-group-label">Men&rsquo;s Hairstyling</span>
+                  <div class="service-chips">
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Men's Hairstyling — Classic" />
+                      <span>Classic</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Men's Hairstyling — Latin" />
+                      <span>Latin</span>
+                    </label>
+                    <label class="service-chip">
+                      <input type="checkbox" name="services" value="Men's Hairstyling — Slick" />
+                      <span>Slick</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="form-field">
+              <label for="booking-message">Message</label>
+              <textarea
+                id="booking-message"
+                name="message"
+                rows="4"
+                placeholder="Additional services, competition category, or floor time if already known..."
+              ></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-full">Send booking request</button>
+          </form>
+
+          <div class="booking-confirmation" id="booking-confirmation" hidden aria-live="polite">
+            <span class="confirmation-mark" aria-hidden="true">&#10003;</span>
+            <h3>Booking Request Received</h3>
+            <p>
+              Thank you, <strong id="confirm-name"></strong>. We have logged your request and <strong>we will reply in Instagram DM</strong> at <span id="confirm-instagram"></span> or via WhatsApp (<span id="confirm-whatsapp"></span>).
+            </p>
+            <dl class="confirmation-summary" id="confirm-summary"></dl>
+            <div class="confirmation-actions">
+              <a
+                href="https://instagram.com/dance_beauty_makers_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Open @dance_beauty_makers_
+              </a>
+              <a
+                href="https://wa.me/380990776207"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+              >
+                WhatsApp +380 99 077 62 07
+              </a>
+              <button type="button" class="btn btn-ghost" id="reset-booking">Submit another request</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Contacts and Footer -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-top" data-reveal>
+        <div class="footer-brand">
+          <p class="eyebrow">Contacts</p>
+          <div class="brand brand--footer">
+            <span class="brand-dbm">DBM</span>
+            <span class="brand-divider" aria-hidden="true"></span>
+            <span class="brand-stack">
+              <span>Dance</span>
+              <span>Beauty</span>
+              <span>Makers</span>
+            </span>
+          </div>
+          <p class="footer-location">
+            Based in Berlin, working at tournaments across Europe and the UK.
+          </p>
+          <div class="footer-phone">
+            <p class="footer-label">WhatsApp &middot; Viber &middot; Telegram</p>
+            <a href="tel:+380990776207" class="phone-link">+380 99 077 62 07</a>
+          </div>
+        </div>
+
+        <div class="footer-instagram">
+          <p class="footer-label">Instagram</p>
+          <ul class="instagram-list">
+            <li>
+              <a href="https://instagram.com/dance_beauty_makers_" target="_blank" rel="noopener noreferrer">
+                <span>@dance_beauty_makers_</span>
+                <span class="link-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/_martynenko_stylist" target="_blank" rel="noopener noreferrer">
+                <span>@_martynenko_stylist</span>
+                <span class="link-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com/_oleg_martynenko" target="_blank" rel="noopener noreferrer">
+                <span>@_oleg_martynenko</span>
+                <span class="link-arrow" aria-hidden="true">&nearr;</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> Dance Beauty Makers. All rights reserved.</p>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
